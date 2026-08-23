@@ -1,0 +1,3 @@
+40 agents, no leader — just proximity. The network rewires itself live. 🕸️
+
+#generativeart #particlesystem #proceduralanimation #creativecoding
